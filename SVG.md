@@ -25,6 +25,10 @@
 - [Inkscape](https://inkscape.org/en/)
 - [Boxy SVG](https://boxy-svg.com/)
 
+## Web Compatibility
+
+- [SVG compatibility](http://caniuse.com/#search=svg)
+
 ## Links
 
 - [SVG on the web](https://svgontheweb.com/)
