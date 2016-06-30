@@ -7,7 +7,9 @@
 
 ## Books
 
+- [SVG Essentials](https://www.amazon.com/SVG-Essentials-J-David-Eisenberg/dp/1449374352/ref=sr_1_1)
 - [Interactive Data Visualization for the Web](http://chimera.labs.oreilly.com/books/1230000000345/index.html)
+- [D3.js in Action](https://www.amazon.com/D3-js-Action-Elijah-Meeks/dp/1617292117/ref=sr_1_10)
 
 ## Specifications
 
@@ -15,6 +17,13 @@
 - [SVG 1.1](https://www.w3.org/TR/SVG11/)
 - [SVG 2](https://www.w3.org/TR/SVG2/)
 - [Tiny SVG 1.2](https://www.w3.org/TR/SVGTiny12/)
+
+## SVG Editors
+
+- [Adobe Illustrator](http://www.adobe.com/sea/products/illustrator.html)
+- [Sketch](https://www.sketchapp.com/)
+- [Inkscape](https://inkscape.org/en/)
+- [Boxy SVG](https://boxy-svg.com/)
 
 ## Links
 
