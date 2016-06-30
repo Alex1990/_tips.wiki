@@ -9,6 +9,13 @@
 
 - [Interactive Data Visualization for the Web](http://chimera.labs.oreilly.com/books/1230000000345/index.html)
 
+## Specifications
+
+- [SVG 1.0](https://www.w3.org/TR/SVG10/)
+- [SVG 1.1](https://www.w3.org/TR/SVG11/)
+- [SVG 2](https://www.w3.org/TR/SVG2/)
+- [Tiny SVG 1.2](https://www.w3.org/TR/SVGTiny12/)
+
 ## Links
 
 - [SVG on the web](https://svgontheweb.com/)
